@@ -4,7 +4,7 @@
       "name": "Интимные истории",
       "folder": "intimnye-istorii",
       "channelId": 1752191027,
-      "lastParsed": "2026-12-15T02:26:27.611Z",
+      "lastParsed": "2026-12-21T15:56:44.830Z",
       "totalMessages": 9920,
       "years": [
         {
@@ -48,12 +48,12 @@
       "name": "Пошлое",
       "folder": "poshloe",
       "channelId": 1088978043,
-      "lastParsed": "2026-12-15T02:26:41.521Z",
-      "totalMessages": 16847,
+      "lastParsed": "2026-12-21T15:56:58.894Z",
+      "totalMessages": 16864,
       "years": [
         {
           "year": 2026,
-          "count": 1123,
+          "count": 1140,
           "file": "2026-messages.json",
           "url": "https://gitnnm.github.io/telegram/poshloe/2026-messages.json",
           "relativeUrl": "/telegram/poshloe/2026-messages.json"
@@ -134,12 +134,12 @@
       "name": "Анонимно | Подслушано",
       "folder": "anonimno_podslushano",
       "channelId": 1194491014,
-      "lastParsed": "2026-12-15T02:26:55.427Z",
-      "totalMessages": 19388,
+      "lastParsed": "2026-12-21T15:57:12.787Z",
+      "totalMessages": 19436,
       "years": [
         {
           "year": 2026,
-          "count": 3543,
+          "count": 3591,
           "file": "2026-messages.json",
           "url": "https://gitnnm.github.io/telegram/anonimno_podslushano/2026-messages.json",
           "relativeUrl": "/telegram/anonimno_podslushano/2026-messages.json"
@@ -189,5 +189,5 @@
       ]
     }
   ],
-  "lastUpdate": "2026-12-15T02:26:55.427Z"
+  "lastUpdate": "2026-12-21T15:57:12.787Z"
 }
